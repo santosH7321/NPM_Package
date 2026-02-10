@@ -1,0 +1,20 @@
+{
+  "name": "express-typed-response",
+  "version": "1.0.0",
+  "description": "express-typed-response is a lightweight TypeScript utility for Express.js that standardizes API responses with strong typing. It provides simple helpers like sendSuccess and sendError to ensure consistent response structures, improved developer experience, and safer, cleaner backend code across large applications.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup src/index.ts --dts --format esm,cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
